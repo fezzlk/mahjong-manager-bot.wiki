@@ -11,12 +11,12 @@
 環境変数 `ADMIN_LINE_USER_ID_LIST_JSON` に LINE ID が含まれているユーザーのみ使用可能となります。
 
 - ユーザー全件取得
-　- GET `/_api/users/all`
+   - GET `/_api/users/all`
 - 半荘全件取得
-  - GET `/_api/hanchans/all` 
+   - GET `/_api/hanchans/all` 
 - 対戦全件取得(a match has many hanchans)
-  - GET `/_api/matches/all`
+   - GET `/_api/matches/all`
 - グループ全件取得
-  - GET `/_api/groups/all`
+   - GET `/_api/groups/all`
 - 設定全件取得
-  - GET `/_api/configs/all`
+   - GET `/_api/configs/all`
