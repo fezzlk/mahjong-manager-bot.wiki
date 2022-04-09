@@ -3,7 +3,7 @@
 - 返答メッセージをそのままコピー
 
 ## API リクエストの送信
-- URL: LINE Bot アカウントに `_URL` と送信
+- URL: LINE Bot アカウントに `_url` と送信
 - Header: {"Authorization": [取得したToken]}
 
 ### エンドポイント一覧
