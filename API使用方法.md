@@ -1,6 +1,6 @@
 ## Token の取得
 - LINE Bot アカウントに `_token` と送信
-- 返答メッセージをそのままコピー
+- 返答メッセージをそのままコピー (`JWT hogefuga~`)
 
 ## API リクエストの送信
 - URL: LINE Bot アカウントに `_url` と送信
