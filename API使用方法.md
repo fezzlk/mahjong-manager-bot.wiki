@@ -7,8 +7,8 @@
 - Header: {"Authorization": [取得したToken]}
 
 ### エンドポイント一覧
-#### 管理者権限
-環境変数 `ADMIN_LINE_USER_ID_LIST_JSON` に LINE ID が含まれているユーザーのみ使用可能
+現在全てのapiで管理者権限が必要です。
+環境変数 `ADMIN_LINE_USER_ID_LIST_JSON` に LINE ID が含まれているユーザーのみ使用可能となります。
 
 - ユーザー全件取得
 　- GET `/_api/users/all`
