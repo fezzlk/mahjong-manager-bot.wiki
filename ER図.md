@@ -1,5 +1,4 @@
 
-![ScreenShot 2022-04-10 12 30 16](https://user-images.githubusercontent.com/38426468/162600301-d2e0b61c-54aa-4388-b076-9d206a477f8f.png)
 
 ### User
 LINE ユーザーアカウントに対応
@@ -50,4 +49,10 @@ LINEグループごとのレート等の設定
 | tobi_prize              |        int        |    飛び賞(ポイント)       |
 | num_of_players              |        int        |   人数        |
 | rounding_method              |        int        |    端数計算方法(1: 3万点以下切り上げ/以上切り捨て, 2: 五捨六入, 3: 四捨五入, 4: 切り捨て, 5: 切り上げ)       |
+
+
+### 編集方法
+Draw.io を開き、ファイルを開くからGitHubを選択。以下ファイルを選択
+
+https://github.com/fezzlk/mahjong-manager-bot/blob/main/ER%20Diagram
 
