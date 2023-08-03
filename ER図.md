@@ -1,4 +1,5 @@
 
+![ER Diagram drawio](https://github.com/fezzlk/mahjong-manager-bot/assets/38426468/faa07126-ee1c-47d9-a78e-113ad5db76c5)
 
 ### User
 LINE ユーザーアカウントに対応
